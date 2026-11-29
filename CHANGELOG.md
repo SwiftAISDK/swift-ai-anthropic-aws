@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.3.1
+## 1.4.0
 
-- Align the provider request identity with @ai-sdk/anthropic-aws 2.0.100 after comparing source, declarations and matching-release tests against 2.0.98. Offline validation passed: node Scripts/test-packages.mjs (56 packages, 3672 owning tests and 1760 compatibility tests), generation, tooling, isolation, and version selection. See Docs/Archive/WeeklyUpstreamAudit20261122.md for retained gaps. Paid provider calls were skipped.
-  Compatibility: Source-compatible request-header update.
+- Use the current Anthropic Messages option to keep later system instructions in supported Claude Platform on AWS conversations. Reviewed npm @ai-sdk/anthropic-aws 2.0.100 to 2.0.104. Offline validation passed with 56 owning packages, 3839 reported owning tests, 1761 compatibility tests and 55 tooling tests. The source audit records matching-release changes and retained coverage gaps. Paid provider calls were skipped.
+  Compatibility: Existing factories, auth modes and workspace headers remain source-compatible. A new minimum on the Anthropic module guarantees the documented shared request behavior.
