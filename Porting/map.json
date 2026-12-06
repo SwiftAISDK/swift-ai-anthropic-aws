@@ -17,7 +17,8 @@
   ],
   "swift": {
     "sources": [
-      "Sources/SwiftAIAnthropicAWS/AnthropicAWSProvider.swift"
+      "Sources/SwiftAIAnthropicAWS/AnthropicAWSProvider.swift",
+      "Sources/SwiftAIAnthropicAWS/PublishedModelCapabilities.swift"
     ],
     "tests": [
       "Tests/SwiftAIAnthropicAWSTests/AnthropicAWSParityAuditTests.swift",

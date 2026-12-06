@@ -3,19 +3,19 @@
   "packages": [
     {
       "name": "@ai-sdk/anthropic-aws",
-      "reviewedVersion": "2.0.104",
+      "reviewedVersion": "2.0.108",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.anthropicAWS`, `AnthropicAWSProvider`, `AnthropicTests.swift`, `AnthropicBedrockUpstream202609Tests.swift`; 2026-11-29 delta: Docs/Archive/WeeklyUpstreamAudit20261129.json",
+      "evidence": "`AIProviders.anthropicAWS`, `AnthropicAWSProvider`, `AnthropicTests.swift`, `AnthropicBedrockUpstream202609Tests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-qBSdEI5Nl7K1aOwBJYLSNN6N+YAXsEVZo5KgyPSMzDmN7w6R4/1iycOI0O2unTv1sov/lj4wO8SKYVeTU3eq0w==",
-      "sourceRef": "npm:@ai-sdk/anthropic-aws@2.0.104",
-      "testRef": "71aa4dd03a840c9a98bc7426402a96fb9fe147c2",
+      "archiveIntegrity": "sha512-nwzWh1x/A+H47s9zm8gHJdek0dpj2EUF+81Lahmz4+XCzggzdKNTrQwNWAUix1wRtL6F1QYq4KfcUS/dQ+pt2g==",
+      "sourceRef": "npm:@ai-sdk/anthropic-aws@2.0.108",
+      "testRef": "768cd3ac4d4940cfe989a32d48dd3701d2ab835e",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "LanguageModelV4",
         "ProviderV4"
       ],
-      "contractReview": "2026-11-29 examined published source, wire and declaration changes against the exact release test files. See Docs/Archive/WeeklyUpstreamAudit20261129.json for translated cases, unchanged coverage and limits."
+      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
     }
   ]
 }

@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-anthropic-aws",
-  "version": "1.4.0",
-  "releaseID": "weekly-upstream-20261129",
+  "version": "1.5.0",
+  "releaseID": "weekly-upstream-20261206",
   "source": {
-    "commit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
-    "baseCommit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
+    "commit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
+    "baseCommit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
     "workingTree": false,
-    "inputsSHA256": "7b87daacc31cbe46864627971576e9bbc663756ee41617776d89e8f269e36151"
+    "inputsSHA256": "88a3578f186faee06c0e0a35568011f2f5dc3dace80922669b8772a51934a37a"
   },
   "dependencies": [
     {
       "package": "swift-ai-core",
-      "from": "1.2.0"
+      "from": "1.9.0"
     },
     {
       "package": "swift-ai-anthropic",
@@ -21,28 +21,28 @@
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261129",
-      "notes": "Use the current Anthropic Messages option to keep later system instructions in supported Claude Platform on AWS conversations. Reviewed npm @ai-sdk/anthropic-aws 2.0.100 to 2.0.104. Offline validation passed with 56 owning packages, 3839 reported owning tests, 1761 compatibility tests and 55 tooling tests. The source audit records matching-release changes and retained coverage gaps. Paid provider calls were skipped.",
-      "compatibility": "Existing factories, auth modes and workspace headers remain source-compatible. A new minimum on the Anthropic module guarantees the documented shared request behavior."
+      "id": "weekly-upstream-20261206",
+      "notes": "Expose the published model capability lookup and align the native npm request identity. Upstream evidence reviewed against @ai-sdk/anthropic-aws 2.0.108.",
+      "compatibility": "Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.2.0 to 1.9.0."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-anthropic-aws",
   "upstream": [
     {
       "name": "@ai-sdk/anthropic-aws",
-      "reviewedVersion": "2.0.104",
+      "reviewedVersion": "2.0.108",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.anthropicAWS`, `AnthropicAWSProvider`, `AnthropicTests.swift`, `AnthropicBedrockUpstream202609Tests.swift`; 2026-11-29 delta: Docs/Archive/WeeklyUpstreamAudit20261129.json",
+      "evidence": "`AIProviders.anthropicAWS`, `AnthropicAWSProvider`, `AnthropicTests.swift`, `AnthropicBedrockUpstream202609Tests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-qBSdEI5Nl7K1aOwBJYLSNN6N+YAXsEVZo5KgyPSMzDmN7w6R4/1iycOI0O2unTv1sov/lj4wO8SKYVeTU3eq0w==",
-      "sourceRef": "npm:@ai-sdk/anthropic-aws@2.0.104",
-      "testRef": "71aa4dd03a840c9a98bc7426402a96fb9fe147c2",
+      "archiveIntegrity": "sha512-nwzWh1x/A+H47s9zm8gHJdek0dpj2EUF+81Lahmz4+XCzggzdKNTrQwNWAUix1wRtL6F1QYq4KfcUS/dQ+pt2g==",
+      "sourceRef": "npm:@ai-sdk/anthropic-aws@2.0.108",
+      "testRef": "768cd3ac4d4940cfe989a32d48dd3701d2ab835e",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "LanguageModelV4",
         "ProviderV4"
       ],
-      "contractReview": "2026-11-29 examined published source, wire and declaration changes against the exact release test files. See Docs/Archive/WeeklyUpstreamAudit20261129.json for translated cases, unchanged coverage and limits."
+      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -61,7 +61,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-anthropic-aws/Porting/map.json",
-      "sha256": "2728cba3e848aa4814d9e4760301089416171ab28a4f4632c487247e36a9611f"
+      "sha256": "d46c336e10ef14a0d4f5cbc7cffac2fe56228c3b712922734dba8bfb27525e62"
     },
     {
       "canonicalPath": "Packages/swift-ai-anthropic-aws/README.md",
@@ -69,7 +69,11 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-anthropic-aws/Sources/SwiftAIAnthropicAWS/AnthropicAWSProvider.swift",
-      "sha256": "8608005a64604d33f9ea4f9fd736b980e10218d8304323a2ba0dcdde49247864"
+      "sha256": "c34207ce95ccac8a2b89e4303fa1b2f1fea2d129ae261d27792aa7923ab9848e"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-anthropic-aws/Sources/SwiftAIAnthropicAWS/PublishedModelCapabilities.swift",
+      "sha256": "e6de27a8a0a20f951b19922d6269546605e8fd41e3823d0f5645b0ec0b3b911b"
     },
     {
       "canonicalPath": "Packages/swift-ai-anthropic-aws/Tests/SwiftAIAnthropicAWSTests/AnthropicAWSParityAuditTests.swift",
@@ -77,7 +81,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-anthropic-aws/Tests/SwiftAIAnthropicAWSTests/AnthropicAWSProviderTests.swift",
-      "sha256": "067a18f30129dcb6bbb2f889fdb2d8a5cae3d1cccca5c7812fc7dd992dca11df"
+      "sha256": "71729aea8607b9456887e5fc6b9befd18d6a84dc472a8b2337d6c85bc223751c"
     },
     {
       "canonicalPath": "Packages/swift-ai-anthropic-aws/Tests/SwiftAIAnthropicAWSTests/FixtureDownloadTransport.swift",
