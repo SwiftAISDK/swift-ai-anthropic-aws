@@ -21,6 +21,7 @@
       "Sources/SwiftAIAnthropicAWS/PublishedModelCapabilities.swift"
     ],
     "tests": [
+      "Tests/SwiftAIAnthropicAWSTests/AnthropicAWSAdvisorTests.swift",
       "Tests/SwiftAIAnthropicAWSTests/AnthropicAWSParityAuditTests.swift",
       "Tests/SwiftAIAnthropicAWSTests/AnthropicAWSProviderTests.swift",
       "Tests/SwiftAIAnthropicAWSTests/FixtureDownloadTransport.swift",

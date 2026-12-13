@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-anthropic-aws",
-  "version": "1.5.0",
-  "releaseID": "weekly-upstream-20261206",
+  "version": "1.6.0",
+  "releaseID": "weekly-upstream-20261213",
   "source": {
-    "commit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
-    "baseCommit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
+    "commit": "3952c6803df060bf4bbf729b0908717f1228a11b",
+    "baseCommit": "3952c6803df060bf4bbf729b0908717f1228a11b",
     "workingTree": false,
-    "inputsSHA256": "88a3578f186faee06c0e0a35568011f2f5dc3dace80922669b8772a51934a37a"
+    "inputsSHA256": "f7b6b85f01b82b790b836c46ecfdfcb546ac740f0ac3cef007baba4143dfd606"
   },
   "dependencies": [
     {
@@ -16,33 +16,33 @@
     },
     {
       "package": "swift-ai-anthropic",
-      "from": "1.6.0"
+      "from": "1.8.0"
     }
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261206",
-      "notes": "Expose the published model capability lookup and align the native npm request identity. Upstream evidence reviewed against @ai-sdk/anthropic-aws 2.0.108.",
-      "compatibility": "Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.2.0 to 1.9.0."
+      "id": "weekly-upstream-20261213",
+      "notes": "Expose Advisor cache writes and TTL splits under shared Anthropic metadata on Claude Platform on AWS.",
+      "compatibility": "Requires swift-ai-anthropic 1.8.0. The existing anthropic-aws key remains available alongside anthropic."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-anthropic-aws",
   "upstream": [
     {
       "name": "@ai-sdk/anthropic-aws",
-      "reviewedVersion": "2.0.108",
+      "reviewedVersion": "2.0.113",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.anthropicAWS`, `AnthropicAWSProvider`, `AnthropicTests.swift`, `AnthropicBedrockUpstream202609Tests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
+      "evidence": "Packages/swift-ai-anthropic-aws/Porting/upstream-tests.json and Docs/Archive/WeeklyUpstreamAudit20261213.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-nwzWh1x/A+H47s9zm8gHJdek0dpj2EUF+81Lahmz4+XCzggzdKNTrQwNWAUix1wRtL6F1QYq4KfcUS/dQ+pt2g==",
-      "sourceRef": "npm:@ai-sdk/anthropic-aws@2.0.108",
-      "testRef": "768cd3ac4d4940cfe989a32d48dd3701d2ab835e",
+      "archiveIntegrity": "sha512-pP6HzPQRnN5MFw6PPX+r04AlL7Uyp11f/v+lQAM/kooDZFzAm2MEtAiJesbX4cci0mmb7DHeQViLH8rieCrwRQ==",
+      "sourceRef": "npm:@ai-sdk/anthropic-aws@2.0.113",
+      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "LanguageModelV4",
         "ProviderV4"
       ],
-      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
+      "contractReview": "Expose Advisor cache writes and TTL splits under shared Anthropic metadata on Claude Platform on AWS. Requires swift-ai-anthropic 1.8.0. The existing anthropic-aws key remains available alongside anthropic."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -61,7 +61,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-anthropic-aws/Porting/map.json",
-      "sha256": "d46c336e10ef14a0d4f5cbc7cffac2fe56228c3b712922734dba8bfb27525e62"
+      "sha256": "da84cf595067e61fd0445d752087c4eac3d659cc0f0fb80ecc141434547d981f"
     },
     {
       "canonicalPath": "Packages/swift-ai-anthropic-aws/README.md",
@@ -69,11 +69,15 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-anthropic-aws/Sources/SwiftAIAnthropicAWS/AnthropicAWSProvider.swift",
-      "sha256": "c34207ce95ccac8a2b89e4303fa1b2f1fea2d129ae261d27792aa7923ab9848e"
+      "sha256": "a2477ad490a349ae1506d9076f4cfd4072413ea39cd4e81d6a9457c65767aab2"
     },
     {
       "canonicalPath": "Packages/swift-ai-anthropic-aws/Sources/SwiftAIAnthropicAWS/PublishedModelCapabilities.swift",
-      "sha256": "e6de27a8a0a20f951b19922d6269546605e8fd41e3823d0f5645b0ec0b3b911b"
+      "sha256": "5ea01b0d4bf1ae7a1aabbb667a0264a63a8b7e3e9d51287a71ae0fd541220bd2"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-anthropic-aws/Tests/SwiftAIAnthropicAWSTests/AnthropicAWSAdvisorTests.swift",
+      "sha256": "2582f47becf95bf64bd9d77a25034f8182be3fa5450e2c06ae5972492374bd9c"
     },
     {
       "canonicalPath": "Packages/swift-ai-anthropic-aws/Tests/SwiftAIAnthropicAWSTests/AnthropicAWSParityAuditTests.swift",
@@ -81,7 +85,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-anthropic-aws/Tests/SwiftAIAnthropicAWSTests/AnthropicAWSProviderTests.swift",
-      "sha256": "71729aea8607b9456887e5fc6b9befd18d6a84dc472a8b2337d6c85bc223751c"
+      "sha256": "7b7b4ccbcbe6917ef5bffa6952a192a1a0827eafff58a0f67b832ac56ed67830"
     },
     {
       "canonicalPath": "Packages/swift-ai-anthropic-aws/Tests/SwiftAIAnthropicAWSTests/FixtureDownloadTransport.swift",
