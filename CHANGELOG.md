@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.6.0
+## 1.6.1
 
-- Expose Advisor cache writes and TTL splits under shared Anthropic metadata on Claude Platform on AWS.
-  Compatibility: Requires swift-ai-anthropic 1.8.0. The existing anthropic-aws key remains available alongside anthropic.
+- Refresh @ai-sdk/anthropic-aws request identification.
+  Compatibility: Retain the existing Swift model interfaces. Requires SwiftAI core 2.0.0.

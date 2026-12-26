@@ -3,19 +3,19 @@
   "packages": [
     {
       "name": "@ai-sdk/anthropic-aws",
-      "reviewedVersion": "2.0.113",
+      "reviewedVersion": "2.0.121",
       "ledgerKind": "provider",
-      "evidence": "Packages/swift-ai-anthropic-aws/Porting/upstream-tests.json and Docs/Archive/WeeklyUpstreamAudit20261213.json",
+      "evidence": "Packages/swift-ai-anthropic-aws/Porting/map.json and the package test suite. Matching-release comparison for 2.0.113 to 2.0.121.",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-pP6HzPQRnN5MFw6PPX+r04AlL7Uyp11f/v+lQAM/kooDZFzAm2MEtAiJesbX4cci0mmb7DHeQViLH8rieCrwRQ==",
-      "sourceRef": "npm:@ai-sdk/anthropic-aws@2.0.113",
-      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
+      "archiveIntegrity": "sha512-6oPRzo4pKNGlQ+bZ3YYxSkkCiapI6Wxp9UJpRJPRqx75aj3iYCUIolMfwmeaMRoqi/5iSibYj+ONowPqoNn1JA==",
+      "sourceRef": "npm:@ai-sdk/anthropic-aws@2.0.121",
+      "testRef": "a57710c493348f2f5f67140938910ea2d23fbfee",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "LanguageModelV4",
         "ProviderV4"
       ],
-      "contractReview": "Expose Advisor cache writes and TTL splits under shared Anthropic metadata on Claude Platform on AWS. Requires swift-ai-anthropic 1.8.0. The existing anthropic-aws key remains available alongside anthropic."
+      "contractReview": "The published runtime matches after normalizing the version, whitespace and comments. Refresh the request identity. TypeScript model option inference is specific to the upstream API."
     }
   ]
 }

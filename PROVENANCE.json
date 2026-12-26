@@ -1,48 +1,48 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-anthropic-aws",
-  "version": "1.6.0",
-  "releaseID": "weekly-upstream-20261213",
+  "version": "1.6.1",
+  "releaseID": "weekly-upstream-20261226",
   "source": {
-    "commit": "3952c6803df060bf4bbf729b0908717f1228a11b",
-    "baseCommit": "3952c6803df060bf4bbf729b0908717f1228a11b",
+    "commit": "de4bb67254b318779294899983b4e5a98763f260",
+    "baseCommit": "de4bb67254b318779294899983b4e5a98763f260",
     "workingTree": false,
-    "inputsSHA256": "f7b6b85f01b82b790b836c46ecfdfcb546ac740f0ac3cef007baba4143dfd606"
+    "inputsSHA256": "424cac97e85355c293be45c1bcdd3ef6a08b370de9a384694957c29e7a03ae53"
   },
   "dependencies": [
     {
       "package": "swift-ai-core",
-      "from": "1.9.0"
+      "from": "2.0.0"
     },
     {
       "package": "swift-ai-anthropic",
-      "from": "1.8.0"
+      "from": "1.9.0"
     }
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261213",
-      "notes": "Expose Advisor cache writes and TTL splits under shared Anthropic metadata on Claude Platform on AWS.",
-      "compatibility": "Requires swift-ai-anthropic 1.8.0. The existing anthropic-aws key remains available alongside anthropic."
+      "id": "weekly-upstream-20261226",
+      "notes": "Refresh @ai-sdk/anthropic-aws request identification.",
+      "compatibility": "Retain the existing Swift model interfaces. Requires SwiftAI core 2.0.0."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-anthropic-aws",
   "upstream": [
     {
       "name": "@ai-sdk/anthropic-aws",
-      "reviewedVersion": "2.0.113",
+      "reviewedVersion": "2.0.121",
       "ledgerKind": "provider",
-      "evidence": "Packages/swift-ai-anthropic-aws/Porting/upstream-tests.json and Docs/Archive/WeeklyUpstreamAudit20261213.json",
+      "evidence": "Packages/swift-ai-anthropic-aws/Porting/map.json and the package test suite. Matching-release comparison for 2.0.113 to 2.0.121.",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-pP6HzPQRnN5MFw6PPX+r04AlL7Uyp11f/v+lQAM/kooDZFzAm2MEtAiJesbX4cci0mmb7DHeQViLH8rieCrwRQ==",
-      "sourceRef": "npm:@ai-sdk/anthropic-aws@2.0.113",
-      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
+      "archiveIntegrity": "sha512-6oPRzo4pKNGlQ+bZ3YYxSkkCiapI6Wxp9UJpRJPRqx75aj3iYCUIolMfwmeaMRoqi/5iSibYj+ONowPqoNn1JA==",
+      "sourceRef": "npm:@ai-sdk/anthropic-aws@2.0.121",
+      "testRef": "a57710c493348f2f5f67140938910ea2d23fbfee",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "LanguageModelV4",
         "ProviderV4"
       ],
-      "contractReview": "Expose Advisor cache writes and TTL splits under shared Anthropic metadata on Claude Platform on AWS. Requires swift-ai-anthropic 1.8.0. The existing anthropic-aws key remains available alongside anthropic."
+      "contractReview": "The published runtime matches after normalizing the version, whitespace and comments. Refresh the request identity. TypeScript model option inference is specific to the upstream API."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -69,7 +69,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-anthropic-aws/Sources/SwiftAIAnthropicAWS/AnthropicAWSProvider.swift",
-      "sha256": "a2477ad490a349ae1506d9076f4cfd4072413ea39cd4e81d6a9457c65767aab2"
+      "sha256": "ac4b92834aa3e0a06f8ca61b1fdad7d36985753c38a875b86d18dce9e579ae31"
     },
     {
       "canonicalPath": "Packages/swift-ai-anthropic-aws/Sources/SwiftAIAnthropicAWS/PublishedModelCapabilities.swift",
@@ -85,7 +85,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-anthropic-aws/Tests/SwiftAIAnthropicAWSTests/AnthropicAWSProviderTests.swift",
-      "sha256": "7b7b4ccbcbe6917ef5bffa6952a192a1a0827eafff58a0f67b832ac56ed67830"
+      "sha256": "ef5be6f456250a8032cdff0bdd5b6aceeed51ec252645a62326a82f44813c023"
     },
     {
       "canonicalPath": "Packages/swift-ai-anthropic-aws/Tests/SwiftAIAnthropicAWSTests/FixtureDownloadTransport.swift",
